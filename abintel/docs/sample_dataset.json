@@ -1,0 +1,122 @@
+{
+  "description": "ABIntel sample dataset — use to seed your database or test the ML engine",
+  "generated_at": "2025-04-21",
+  "experiments": [
+    {
+      "id": "exp_001",
+      "name": "Homepage CTA Button Color",
+      "description": "Green vs Blue primary action button",
+      "hypothesis": "Changing CTA to green will increase clicks by 15% due to higher visual contrast",
+      "status": "running",
+      "category": "UI/UX",
+      "conversions_a": 645,
+      "visitors_a": 12430,
+      "conversions_b": 802,
+      "visitors_b": 12401,
+      "baseline_rate": 0.052,
+      "mde": 0.005,
+      "daily_visitors": 2000,
+      "baseline_revenue": 85.0,
+      "created_days_ago": 12
+    },
+    {
+      "id": "exp_002",
+      "name": "Checkout Flow Redesign",
+      "description": "3-step vs single page checkout",
+      "hypothesis": "Single-page checkout reduces cognitive load and drop-off",
+      "status": "running",
+      "category": "Checkout",
+      "conversions_a": 276,
+      "visitors_a": 8902,
+      "conversions_b": 338,
+      "visitors_b": 8890,
+      "baseline_rate": 0.031,
+      "mde": 0.003,
+      "daily_visitors": 1500,
+      "baseline_revenue": 220.0,
+      "created_days_ago": 7
+    },
+    {
+      "id": "exp_003",
+      "name": "Pricing Page Layout",
+      "description": "Feature-focused vs price-focused table",
+      "hypothesis": "Feature-first layout highlights value proposition more clearly",
+      "status": "paused",
+      "category": "Pricing",
+      "conversions_a": 125,
+      "visitors_a": 5210,
+      "conversions_b": 120,
+      "visitors_b": 5198,
+      "baseline_rate": 0.024,
+      "mde": 0.002,
+      "daily_visitors": 800,
+      "baseline_revenue": 499.0,
+      "created_days_ago": 14
+    },
+    {
+      "id": "exp_004",
+      "name": "Email Subject Line AI",
+      "description": "AI-generated vs manual email subjects",
+      "hypothesis": "AI-optimized subject lines personalized per user segment improve open rates",
+      "status": "completed",
+      "category": "Email",
+      "conversions_a": 9100,
+      "visitors_a": 50000,
+      "conversions_b": 12350,
+      "visitors_b": 50000,
+      "baseline_rate": 0.182,
+      "mde": 0.01,
+      "daily_visitors": 5000,
+      "baseline_revenue": 45.0,
+      "created_days_ago": 21
+    }
+  ],
+  "ml_results": [
+    {
+      "experiment_id": "exp_001",
+      "prob_a_wins": 0.12,
+      "prob_b_wins": 0.88,
+      "expected_uplift_pct": 24.4,
+      "decision": "scale_variant_b",
+      "decision_confidence": 0.88,
+      "roi_annual_estimate": 485000,
+      "model_version": "bayesian-v3.2.1"
+    },
+    {
+      "experiment_id": "exp_002",
+      "prob_a_wins": 0.21,
+      "prob_b_wins": 0.79,
+      "expected_uplift_pct": 22.6,
+      "decision": "continue",
+      "decision_confidence": 0.72,
+      "roi_annual_estimate": 320000,
+      "model_version": "bayesian-v3.2.1"
+    },
+    {
+      "experiment_id": "exp_003",
+      "prob_a_wins": 0.55,
+      "prob_b_wins": 0.45,
+      "expected_uplift_pct": -4.2,
+      "decision": "stop_test",
+      "decision_confidence": 0.45,
+      "roi_annual_estimate": 0,
+      "model_version": "bayesian-v3.2.1"
+    },
+    {
+      "experiment_id": "exp_004",
+      "prob_a_wins": 0.02,
+      "prob_b_wins": 0.98,
+      "expected_uplift_pct": 35.7,
+      "decision": "scale_variant_b",
+      "decision_confidence": 0.98,
+      "roi_annual_estimate": 980000,
+      "model_version": "bayesian-v3.2.1"
+    }
+  ],
+  "time_series": {
+    "exp_001": {
+      "control_a": [4.9,5.1,5.0,5.2,5.2,5.3,5.2,5.1,5.2,5.2,5.1,5.2],
+      "variant_b": [5.2,5.6,5.8,6.0,6.1,6.2,6.3,6.2,6.3,6.4,6.5,6.47]
+    }
+  }
+}
