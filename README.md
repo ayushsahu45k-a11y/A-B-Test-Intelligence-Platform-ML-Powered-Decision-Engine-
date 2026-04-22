@@ -2,7 +2,7 @@
 
 > **Production-grade Bayesian decision engine that reduces experimentation time by 40–70%**
 
-[![CI/CD](https://github.com/ayushsahu45k-a11y/abintel/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/yourusername/abintel/actions)
+[![CI/CD](https://github.com/ayushsahu45k-a11y/A-B-Test-Intelligence-Platform-ML-Powered-Decision-Engine-/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/ayushsahu45k-a11y/A-B-Test-Intelligence-Platform-ML-Powered-Decision-Engine-/actions)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://python.org)
 [![Next.js 14](https://img.shields.io/badge/Next.js-14-black.svg)](https://nextjs.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
